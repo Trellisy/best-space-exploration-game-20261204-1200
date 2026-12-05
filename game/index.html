@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starward Survey — a deep-survey run in the Veyra system</title>
+<meta name="description" content="Starward Survey: fly the survey ship SSV Kestrel through the Veyra system, scan six anomaly sites, harvest fuel and xenocrystals, and get home before the clock runs out. An original game built for make.fun's best space exploration game bounty.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game" aria-label="Starward Survey game canvas"></canvas>
+<div id="fallback" hidden>
+  <h1>Starward Survey</h1>
+  <p>This game needs JavaScript and a desktop browser. Keyboard: W thrust, A/D turn, S brake, E scan, F survey. Mouse: click anywhere to fly there, click the buttons to scan, survey and pause.</p>
+</div>
+<script>
+  // If modules fail to load, say so in plain text instead of a black screen.
+  window.addEventListener('error', function (e) {
+    if (e.message && e.message.indexOf('Failed to fetch') !== -1) return;
+  }, true);
+  document.getElementById('fallback').hidden = true;
+</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
